@@ -62,7 +62,7 @@ ${\color{#D6D0AC}\text{✧}}$ [Les renier](https://www.wattpad.com/1667172838) $
 </td>
 <td width="70%" align="center" valign="middle">
 
-<img src="https://github.com/DoveScrib/DoveScrib/blob/3fc3f883cad5f3ef9738705b7fcf4a5b4fe71da7/Sans%20titre%20565_20261113223349.png" width="100%"/>
+<img src="https://github.com/DoveScrib/DoveScrib/blob/17c2da7c5f2fb40a399d9fec7b79b7585b5a79b9/Sans%20titre%20565_20261113230158.png" width="100%"/>
 
 </td>
 </tr>
