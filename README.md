@@ -81,5 +81,5 @@ ${\color{#E2E6DE}\text{𓎢𓎠𓎠𓎟𓎠𓎠𓎡 𓎢𓎠𓎠𓎟𓎠𓎠𓎡
 </div>
 
 <p align="center">
-  <img src="https://github.com/DoveScrib/DoveScrib/blob/0eeb18e85976bcf244c5c87e1a90365081aa2686/Sans%20titre%20560_20261113193655.png" width="950">
+  <img src="https://github.com/DoveScrib/DoveScrib/blob/6b52278e3b94bc0b82d5b0307f50d35ea057afe2/Sans%20titre%20560_20261113193655.png" width="950">
 </p>
