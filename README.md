@@ -9,7 +9,7 @@
 </div>
 
 <div align="center">
-  <img align="left" src="https://github.com/DoveScribe/DoveScribe/blob/a5ae90808dacb3a471fd655caaf52481d68ef0e8/Sans%20titre%20545_0014-37-22_20261113190832.png" width="450" alt="Alice" />
+  <img align="left" src="https://github.com/DoveScrib/DoveScrib/blob/3a4900d70a29a5925484b9190c0bf0f813de899c/Sans%20titre%20545_0013-59-16_20261113190315.png" width="450" alt="Alice" />
 
   <div align="center">
 
