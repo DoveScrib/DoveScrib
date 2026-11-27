@@ -33,7 +33,7 @@ ${\color{#D6D0AC}\text{𝕿һᥱ}}$ ⠀ ${\color{#B2A792}\text{𝕮ᥲrᥒᥲ᥎
 </div>
 
 <p align="center">
-  <img src="https://github.com/DoveScrib/DoveScrib/blob/0723537cc5642cd728b624d8c39b0bfa25d04f5a/Sans%20titre%20568_20261113225107.png" width="650">
+  <img src="https://github.com/DoveScrib/DoveScrib/blob/2e5716487bb0ace5b8500733cc22a7cfe766c7fa/50864EEC-565A-4613-A091-57B2E69AAE09.png" width="650">
 </p>
 
 <div align="center">
