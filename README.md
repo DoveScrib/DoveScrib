@@ -41,7 +41,7 @@ ${\color{#D6D0AC}\text{𝕿һᥱ}}$ ⠀ ${\color{#B2A792}\text{𝕮ᥲrᥒᥲ᥎
 <tr>
 <td width="30%" align="center" valign="middle">
 
-<img src="https://github.com/DoveScrib/DoveScrib/blob/6ef18f4647525281737e65189ab8853791b1da78/Sans%20titre%20562_20261113201010.png" width="100%"/>
+<img src="https://github.com/DoveScrib/DoveScrib/blob/05dbac87feb0f6f5d346b590c28b5dca7f4d194e/Sans%20titre%2025_20261129234749.png" width="100%"/>
 
 <br/>
 
