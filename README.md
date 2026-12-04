@@ -26,7 +26,7 @@ ${\color{#E2E6DE}\text{𓎢𓎠𓎠𓎟𓎠𓎠𓎡 𓎢𓎠𓎠𓎟𓎠𓎠𓎡
 
 ${\color{#BDB8A1}\text{Currently}}$ ⠀ ${\color{#E2E6DE}\text{writing}}$ ⠀ ${\color{#B2A792}\text{:}}$
 
-[The Carnaval of EverNight](https://www.wattpad.com/1666139884)
+[The Carnaval of Evernight](https://www.wattpad.com/1666139884)
 
   </p>
 
@@ -49,7 +49,7 @@ ${\color{#BDB8A1}\text{Currently}}$ ⠀ ${\color{#E2E6DE}\text{writing}}$ ⠀ ${
 <p align="center">
 <div align="left">
 
-${\color{#D6D0AC}\text{✧}}$ [The Carnaval of EverNight](https://www.wattpad.com/1666139884)
+${\color{#D6D0AC}\text{✧}}$ [The Carnaval of Evernight](https://www.wattpad.com/1666139884)
 
 ${\color{#D6D0AC}\text{✧}}$ [The School Killer](https://www.wattpad.com/1663431921)
 
@@ -74,7 +74,7 @@ ${\color{#D6D0AC}\text{✧}}$ [Les renier](https://www.wattpad.com/1667172838) $
 
 ${\color{#C6B296}\text{If ⠀ your ⠀ interested ⠀ in ⠀}}$ ${\color{#E2E6DE}\text{Reading}}$ ${\color{#C6B296}\text{, ⠀ or ⠀}}$<br/>
 ${\color{#D8C3A5}\text{just ⠀ a ⠀ big ⠀ fan ⠀ ✧f ⠀ Clowns ⠀ medieval ⠀ go ⠀ read ⠀ ⠀}}$<br/>
-${\color{#C6B296}\text{The ⠀}}$ ${\color{#E2E6DE}\text{Carnaval}}$ ${\color{#C6B296}\text{ ⠀ of ⠀ EverNight ⠀ on ⠀}}$<br/>
+${\color{#C6B296}\text{The ⠀}}$ ${\color{#E2E6DE}\text{Carnaval}}$ ${\color{#C6B296}\text{ ⠀ of ⠀ Evernight ⠀ on ⠀}}$<br/>
 ${\color{#D8C3A5}\text{Wattpad ⠀ Pretty ⠀ please ⠀ ✧}}$
 
 ${\color{#E2E6DE}\text{𓎢𓎠𓎠𓎟𓎠𓎠𓎡 𓎢𓎠𓎠𓎟𓎠𓎠𓎡𓎢𓎠𓎠𓎟𓎠𓎠𓎡}}$
