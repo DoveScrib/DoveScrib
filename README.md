@@ -26,7 +26,8 @@ ${\color{#E2E6DE}\text{𓎢𓎠𓎠𓎟𓎠𓎠𓎡 𓎢𓎠𓎠𓎟𓎠𓎠𓎡
 
 ${\color{#BDB8A1}\text{Currently}}$ ⠀ ${\color{#E2E6DE}\text{writing}}$ ⠀ ${\color{#B2A792}\text{:}}$
 
-${\color{#D6D0AC}\text{𝕿һᥱ}}$ ⠀ ${\color{#B2A792}\text{𝕮ᥲrᥒᥲ᥎ᥲᥣ}}$ ⠀ ${\color{#E2E6DE}\text{᥆𝖿}}$ ⠀ ${\color{#C2BFAF}\text{𝕰᥎ᥱrᥒіgһ𝗍}}$
+[The Carnaval of EverNight](https://www.wattpad.com/1666139884)
+
   </p>
 
   </div>
